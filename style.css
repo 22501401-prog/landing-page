@@ -1,0 +1,270 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f3f3f3;
+}
+
+.hero{
+    background:url("banner-01.png") center/cover;
+    height:600px;
+    color:white;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+}
+
+.logo{
+    width:90px;
+    border-radius: 50%;
+}
+
+.menu{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.hero-text{
+    height:80%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-text h1{
+    font-size:60px;
+    text-align:center;
+}
+
+.beneficios{
+    background:#083d1e;
+    color:white;
+    padding:50px;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.beneficios button{
+    width:200px;
+    padding:15px;
+    border:none;
+    border-radius:30px;
+    margin:auto;
+    cursor:pointer;
+    background-color: #65da73;
+    color: white;
+}
+
+.depoimentos{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:250px;
+    background:#0d3d1d;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.formulario{
+    display:flex;
+    justify-content:center;
+    padding:50px;
+}
+
+.form-box{
+    width:500px;
+    background:#cbe4cb;
+}
+
+.form-top{
+    background:#0d3d1d;
+    color:white;
+    padding:15px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    padding:30px;
+}
+
+input{
+    padding:15px;
+}
+
+form button{
+    padding:18px;
+    border:none;
+    background:#59c96a;
+    color:white;
+    font-size:20px;
+    border-radius:20px;
+}
+
+.urgencia{
+    background:#083d1e;
+    color:white;
+    text-align:center;
+    padding:80px;
+}
+
+.urgencia button{
+    margin-top:20px;
+    padding:15px 40px;
+    border:none;
+    border-radius:30px;
+    background:#65da73;
+    color:white;
+}
+
+.garantia{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:50px;
+    background-color:white;
+    flex-wrap:wrap;
+}
+
+.garantia img{
+    width:150px;
+}
+
+.produtos{
+    width:100%;
+    margin:auto;
+    padding:30px 0;
+}
+
+.produtos h2{
+    margin-bottom:35px;
+    font-size:38px;
+    text-align:center;
+}
+
+.produtos-container{
+    display: flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.produto-card{
+    width:220px;
+    background:white;
+    margin: auto;
+    transition:.3s;
+    min-height: 150px;
+}
+
+.produto-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.produto-info{
+    background:#cfe8cf;
+    padding: 10px;
+    min-height: 140px;
+    margin-top: 0;
+}
+
+.produto-info h3{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.produto-info span{
+    font-size:13px;
+}
+
+.preco-antigo{
+    font-size:14px;
+    text-decoration:line-through;
+    color:#555;
+    margin-bottom:5px;
+}
+
+.diferenciais{
+    display:flex;
+    flex-wrap:wrap;
+    background-color: #083d1e;
+    color: white;
+}
+
+.item{
+    width:50%;
+    min-height:300px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.item img{
+    width:100%;
+    max-width:600px;
+}
+
+.item ul{
+    font-size: 28px;
+}
+
+.cta-final{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+    padding:80px;
+}
+
+.cta-final button{
+    padding:15px 50px;
+    border:none;
+    border-radius:25px;
+    background:#62cf71;
+    color:white;
+    font-size:20px;
+}
+
+footer{
+    background:url("12830408-m.jpg") center/cover;
+    color:white;
+    padding:150px;
+
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
